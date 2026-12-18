@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citygate tunnel demo</title>
+<link rel="stylesheet" href="./tunnel-demo.css">
+<script type="module" src="./tunnel-demo.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="panel">
+  <label for="speed">speed</label>
+  <input id="speed" type="range" min="0.3" max="2.5" step="0.05" value="1">
+  <output id="speedOut">1.00</output>
+  <label for="density">density</label>
+  <input id="density" type="range" min="0.4" max="2" step="0.05" value="1">
+  <output id="densityOut">1.00</output>
+  <div class="row">
+    <button id="cruise" type="button">Cruise</button>
+    <button id="idle" type="button">Idle</button>
+    <button id="boost" type="button">Boost</button>
+    <button id="flash" type="button">Flash</button>
+  </div>
+  <div class="row">
+    <button id="leave" type="button">playTunnel()</button>
+    <button id="arrive" type="button">playTunnel({arrive})</button>
+  </div>
+  <span class="note" id="fps"></span>
+</div>
+</body>
+</html>

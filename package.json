@@ -1,0 +1,40 @@
+{
+  "name": "citygate-gate-kit",
+  "version": "0.1.0",
+  "description": "Optional visuals for worlds connected to Citygate: the 3D dialing gate, the tunnel between worlds and a waiting screen.",
+  "type": "module",
+  "exports": {
+    "./ring": "./src/citygate-ring.js",
+    "./tunnel": "./src/citygate-tunnel.js",
+    "./waiting": "./src/citygate-waiting.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "metaverse",
+    "portal",
+    "stargate",
+    "threejs",
+    "webgl",
+    "loading-screen",
+    "webxr"
+  ],
+  "homepage": "https://citygate.dev/docs/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/citygate-dev/gate-kit.git"
+  },
+  "peerDependencies": {
+    "three": ">=0.150.0"
+  },
+  "peerDependenciesMeta": {
+    "three": {
+      "optional": true
+    }
+  },
+  "license": "MIT",
+  "sideEffects": false
+}
