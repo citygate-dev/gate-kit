@@ -22,7 +22,7 @@
 //
 // group: origin on the ground under the gate centre, gate in the local XY plane,
 // travelers cross along Z. group.userData.citygate describes the aperture.
-// update(): time in seconds, near 0..1 (player proximity), leaving 0..1 (traveler
+// update(): time in seconds, near 0..1 (traveler proximity), leaving 0..1 (traveler
 // stepping through). Allocation free.
 // setStyle(): partial style; colors update in place, size/preset/glyphs/label/light rebuild.
 // dispose(): frees every geometry, material and texture this gate created and empties

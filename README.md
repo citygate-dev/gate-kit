@@ -1,4 +1,14 @@
-# Citygate gate kit
+<p align="center">
+  <a href="https://citygate.dev"><img src="https://raw.githubusercontent.com/citygate-dev/.github/main/profile/logo.png" alt="Citygate" width="96"></a>
+</p>
+
+<h1 align="center">Citygate gate kit</h1>
+
+<p align="center">Optional visuals for worlds connected to Citygate: the dialing gate, the tunnel and a waiting screen.</p>
+
+<p align="center">
+  <a href="https://citygate.dev">Website</a> · <a href="https://citygate.dev/docs/">Docs</a> · <a href="https://citygate.dev/worlds/">Worlds</a> · <a href="https://discord.gg/QwhcDttCq">Discord</a>
+</p>
 
 Optional visuals for worlds connected to [Citygate](https://citygate.dev), the router between virtual worlds. Use any of them, change them, or draw your own: Citygate only needs a way for travelers to walk through a gate.
 
