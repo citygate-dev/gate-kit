@@ -29,7 +29,7 @@ import {playTunnel} from 'https://citygate.dev/sdk/citygate-tunnel.js';
 import {showWaiting} from 'https://citygate.dev/sdk/citygate-waiting.js';
 ```
 
-Or from npm: `npm install citygate-gate-kit`, then `import {createRing} from 'citygate-gate-kit/ring'`.
+Install the package with `npm install https://citygate.dev/downloads/citygate-gate-kit.tgz`. Then use `import {createRing} from 'citygate-gate-kit/ring'`. Type declarations ship with the package. For walk-through Three.js gates and React Three Fiber, see [engine integrations](https://citygate.dev/docs/build/engines/).
 
 ```js
 // A gate in a three.js scene

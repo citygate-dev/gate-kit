@@ -257,6 +257,8 @@ function horizonFrag(THREE) {
     : '#include <encodings_fragment>';
   return /* glsl */ `
 uniform vec3 uColor;
+uniform sampler2D uPreview;
+uniform float uPicture;
 uniform float uTime;
 uniform float uNear;
 uniform float uLeaving;
@@ -325,6 +327,12 @@ void main() {
   col += uColor * fres * 0.3;
 
   col *= 0.62 + 0.45 * uNear;
+
+  if (uPicture > 0.5) {
+    vec2 uv = vec2(0.5) + vQ * vec2(0.28125, 0.5);
+    vec3 view = texture2D(uPreview, clamp(uv, vec2(0.0), vec2(1.0))).rgb;
+    col = mix(col, view, (0.70 + 0.23 * uNear) * smoothstep(0.02, 0.24, e));
+  }
 
   // traveler crossing: wash toward white, strongest in the middle
   float flare = smoothstep(0.0, 1.0, uLeaving);
@@ -659,6 +667,8 @@ export function createRing(THREE, options = {}) {
           uLeaving: { value: 0 },
           uSurge: { value: 0 },
           uColor: { value: new THREE.Color() },
+          uPreview: { value: null },
+          uPicture: { value: 0 },
           uSeed: { value: seed },
           uRadius: { value: apertureR },
           uShape: { value: preset === 'arch' ? 1 : 0 },

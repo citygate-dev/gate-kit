@@ -1,12 +1,24 @@
 {
   "name": "citygate-gate-kit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Optional visuals for worlds connected to Citygate: the 3D dialing gate, the tunnel between worlds and a waiting screen.",
   "type": "module",
   "exports": {
-    "./ring": "./src/citygate-ring.js",
-    "./tunnel": "./src/citygate-tunnel.js",
-    "./waiting": "./src/citygate-waiting.js"
+    "./ring": {
+      "types": "./src/citygate-ring.d.ts",
+      "import": "./src/citygate-ring.js",
+      "default": "./src/citygate-ring.js"
+    },
+    "./tunnel": {
+      "types": "./src/citygate-tunnel.d.ts",
+      "import": "./src/citygate-tunnel.js",
+      "default": "./src/citygate-tunnel.js"
+    },
+    "./waiting": {
+      "types": "./src/citygate-waiting.d.ts",
+      "import": "./src/citygate-waiting.js",
+      "default": "./src/citygate-waiting.js"
+    }
   },
   "files": [
     "src",
